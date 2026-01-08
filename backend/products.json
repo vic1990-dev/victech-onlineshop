@@ -1,0 +1,20 @@
+[
+  {
+    "name": "",
+    "price": 500000,
+    "image": "",
+    "specs": {
+      "Display": { "Size": "6.1", "Type": "OLED" },
+      "Camera": { "Rear": "12MP" }
+    }
+  },
+  {
+    "name": "",
+    "price": 450000,
+    "image": "",
+    "specs": {
+      "Display": { "Size": "6.2", "Type": "AMOLED" },
+      "Camera": { "Rear": "50MP" }
+    }
+  }
+]
